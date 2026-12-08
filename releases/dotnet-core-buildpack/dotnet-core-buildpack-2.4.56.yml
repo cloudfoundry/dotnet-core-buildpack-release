@@ -1,0 +1,27 @@
+name: dotnet-core-buildpack
+version: 2.4.56
+commit_hash: bf7e0b3
+uncommitted_changes: false
+jobs:
+- name: dotnet-core-buildpack
+  version: 6d04b20c750146c54a7ee5d21de4be5bea00b70686c45a58d40a2966d8ef44df
+  fingerprint: 6d04b20c750146c54a7ee5d21de4be5bea00b70686c45a58d40a2966d8ef44df
+  sha1: sha256:c9786668dd982c17852f9c5d3b17480215fe20b6688bd089d281a7a3a1743e89
+  packages:
+  - dotnet-core-buildpack-cflinuxfs5
+  - dotnet-core-buildpack-cflinuxfs4
+packages:
+- name: dotnet-core-buildpack-cflinuxfs4
+  version: 50c3b79fb8945512693cfbbdd91f87522a67a869c2b3b4ff04c51dd98df8bd79
+  fingerprint: 50c3b79fb8945512693cfbbdd91f87522a67a869c2b3b4ff04c51dd98df8bd79
+  sha1: sha256:7de6f83158fda55a6ad63801cd2dfe20406651df008c72020323730f99efc108
+  dependencies: []
+- name: dotnet-core-buildpack-cflinuxfs5
+  version: 0ef2b716ec6dc9dab617dd2e5e4aa3d24a63095f8bb721830030f54759d9c1bd
+  fingerprint: 0ef2b716ec6dc9dab617dd2e5e4aa3d24a63095f8bb721830030f54759d9c1bd
+  sha1: sha256:eb2870ba750bb26539912ee6d9a05f8c07ab7f32227d1f939a4f2f339845b0e7
+  dependencies: []
+license:
+  version: 1dfc9384da0b01d8ea6ce3e94311127dfc657c6400f9294a20e2153be7bc6af5
+  fingerprint: 1dfc9384da0b01d8ea6ce3e94311127dfc657c6400f9294a20e2153be7bc6af5
+  sha1: sha256:7e82608c2f743eb08fda30fb93a02028c9adcd49448009729fdb6db2d897d568
