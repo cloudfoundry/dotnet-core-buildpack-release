@@ -1,8 +1,8 @@
-dotnet-core-buildpack/dotnet-core_buildpack-cflinuxfs4-v2.4.56.zip:
-  size: 6198295
-  object_id: af913ab3-9e0c-4b15-6d03-67b26969e60b
-  sha: sha256:6f2e858be3d26f6f3d820403eab80155ce084d055dd263de9b0c136f089203ab
-dotnet-core-buildpack/dotnet-core_buildpack-cflinuxfs5-v2.4.56.zip:
-  size: 6198394
-  object_id: fe8799ba-21c8-41d6-6db0-37701acd48ff
-  sha: sha256:36c83279a0993773ec622afb520943a0b887ea7147d05a81c1ebede831881793
+dotnet-core-buildpack/dotnet-core_buildpack-cflinuxfs4-v2.4.57.zip:
+  size: 6198288
+  object_id: d29c31cd-6836-42ef-5ea1-cfc23fc39e1c
+  sha: sha256:4d6cbacf0f8306b20d9cc3574f49c4ec3a3b3e432b4119b7ade8eb5b6ac01e10
+dotnet-core-buildpack/dotnet-core_buildpack-cflinuxfs5-v2.4.57.zip:
+  size: 6198385
+  object_id: 7943c3c5-a99c-410e-6695-8577f9656114
+  sha: sha256:ad56c318095a88aec7a8c5a01952e4fbaa47be5fef74488e1986dd09dbe7bc11
